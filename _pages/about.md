@@ -33,9 +33,11 @@ latest_posts:
   style="float:right; margin:0 0 1rem 1rem; max-width:220px; width:33%; height:auto; border-radius:50%;"
 />
 
-I am part of [LAS Group](https://las.inf.ethz.ch/) at [ETH Zürich](https://ethz.ch/en.html). During my PhD I was advised by [Andreas Krause](https://las.inf.ethz.ch/krausea) and [Florian Dörfler](https://dorfler.ethz.ch/).
-During my PhD I developed algorithms in the area of continuous-time RL, safe RL, optimistic RL, Bayesian Deep Learning, etc.  
-From June 2025 to October 2025 I was Research Scientist Intern at Google DeepMind working on post-training of LLMs. 
+Since May 2026 I am a Research Scientist at [Google DeepMind](https://deepmind.google/), where I work on post-training of large language models.
+
+I did my PhD in the [LAS Group](https://las.inf.ethz.ch/) at [ETH Zürich](https://ethz.ch/en.html), advised by [Andreas Krause](https://las.inf.ethz.ch/krausea) and [Florian Dörfler](https://dorfler.ethz.ch/).
+During my PhD I developed algorithms in the areas of continuous-time RL, safe RL, optimistic exploration in RL, and Bayesian deep learning.
+From June 2025 to October 2025 I was a Research Scientist Intern at Google DeepMind, working on post-training of LLMs.
 
 Prior to my PhD I did Data Science Master at ETH Zürich and Mathematics Bachelor at University of Ljubljana. For my master thesis I received ETH Medal and for Bachelor thesis I received Faculty Preseren Prize. 
 
